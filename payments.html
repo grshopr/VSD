@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Vassalboro Sanitary District – Payments</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="top-bar">
+    <span>Vassalboro Sanitary District • Vassalboro, Maine</span>
+    <span>Questions? Call (207) 872-7263 • <a href="mailto:vassalborosd@gmail.com">Email Us</a></span>
+  </div>
+
+  <header>
+    <div class="header-inner">
+      <div class="site-title">
+        <h1>Vassalboro Sanitary District</h1>
+        <span>Serving East &amp; North Vassalboro since 1972</span>
+      </div>
+      <nav>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="payments.html" class="active">Payments</a></li>
+          <li><a href="meetings.html">Meetings</a></li>
+          <li><a href="documents.html">Public Information</a></li>
+          <li><a href="contact.html">Contact &amp; Hours</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <div class="page-header">
+    <div class="page-header-inner">
+      <h2>Payments</h2>
+      <p>Information on how to pay your sewer bill, including online and by-mail options.</p>
+    </div>
+  </div>
+
+  <main>
+    <section>
+      <div class="two-column">
+        <div>
+          <h2 class="section-title">Online Payments</h2>
+          <div class="card">
+            <h3>Pay Online via Maine PayPort</h3>
+            <p>
+              The District accepts secure online payments through the State of Maine PayPort system.
+              Major credit and debit cards are accepted, and a small third-party processing fee may apply.
+            </p>
+            <p style="margin-top:0.4rem;">
+              <a
+                class="btn btn-primary"
+                href="https://apps1.web.maine.gov/cgi-bin/ePayment/online/disclaimer?sid=2002"
+                target="_blank"
+                rel="noopener"
+              >
+                Go to Online Payment Portal
+              </a>
+            </p>
+            <p style="margin-top:0.6rem; font-size:0.9rem; color:var(--text-muted);">
+              Please have your current sewer bill available when making an online payment so that you can
+              enter your account information accurately.
+            </p>
+          </div>
+        </div>
+
+        <div>
+          <h2 class="section-title">By Mail or Drop-Off</h2>
+          <div class="card">
+            <h3>Pay by Mail</h3>
+            <p>
+              Checks or money orders (no cash) may be mailed to:
+            </p>
+            <p>
+              <strong>Vassalboro Sanitary District</strong><br />
+              PO Box 183<br />
+              North Vassalboro, ME 04962
+            </p>
+            <p style="margin-top:0.4rem;">
+              Please include the payment coupon or note your account number on the memo line.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2 class="section-title">Billing &amp; Rate Information</h2>
+      <div class="two-column">
+        <div class="card">
+          <h3>Billing Schedule</h3>
+          <p>
+            Sewer bills are issued on a regular schedule as established by the Board of Trustees.
+            Customers are responsible for payment by the due date listed on the bill.
+          </p>
+          <p style="margin-top:0.4rem;">
+            Unpaid balances may be subject to interest charges and collection procedures in accordance
+            with Maine law and District policy.
+          </p>
+        </div>
+        <div class="card">
+          <h3>Rates &amp; Policies</h3>
+          <p>
+            Current sewer rates, fees, and billing policies are available on the Public Information page.
+          </p>
+          <p style="margin-top:0.4rem;">
+            <a href="documents.html">View rate schedules &raquo;</a>
+          </p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-inner">
+      <div>
+        &copy; <span id="year"></span> Vassalboro Sanitary District. All rights
+        reserved.
+      </div>
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="payments.html">Payments</a>
+        <a href="documents.html">Public Information</a>
+        <a href="contact.html">Contact</a>
+      </div>
+    </div>
+    <script>
+      document.getElementById("year").textContent = new Date().getFullYear();
+    </script>
+  </footer>
+</body>
+</html>

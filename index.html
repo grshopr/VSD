@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Vassalboro Sanitary District – Home</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="top-bar">
+    <span>Vassalboro Sanitary District • Vassalboro, Maine</span>
+    <span>Questions? Call (207) 872-7263 • <a href="mailto:vassalborosd@gmail.com">Email Us</a></span>
+  </div>
+
+  <header>
+    <div class="header-inner">
+      <div class="site-title">
+        <h1>Vassalboro Sanitary District</h1>
+        <span>Serving East &amp; North Vassalboro since 1972</span>
+      </div>
+      <nav>
+        <ul>
+          <li><a href="index.html" class="active">Home</a></li>
+          <li><a href="payments.html">Payments</a></li>
+          <li><a href="meetings.html">Meetings</a></li>
+          <li><a href="documents.html">Public Information</a></li>
+          <li><a href="contact.html">Contact &amp; Hours</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="hero-inner">
+      <div>
+        <h2>Safe, Reliable Wastewater Service for Our Community</h2>
+        <p>
+          The Vassalboro Sanitary District is a quasi-municipal utility providing
+          wastewater collection and conveyance service to residents and
+          businesses in the villages of East and North Vassalboro.
+        </p>
+        <p class="hero-highlight">
+          Our mission is to protect public health and the environment while
+          providing dependable service at the lowest practical cost.
+        </p>
+        <div class="hero-buttons">
+          <a class="btn btn-primary" href="payments.html">Pay Your Bill</a>
+          <a class="btn btn-outline" href="meetings.html">Board Meetings &amp; Notices</a>
+        </div>
+      </div>
+
+      <aside class="hero-side-card">
+        <h3>Office &amp; Hours</h3>
+        <p><strong>Mailing Address</strong><br />
+          Vassalboro Sanitary District<br />
+          PO Box 183<br />
+          North Vassalboro, ME 04962
+        </p>
+        <p><strong>Physical Location</strong><br />
+          275 Cemetery Street<br />
+          Vassalboro, ME 04989<br />
+          <em>(Unmanned office – no deliveries)</em>
+        </p>
+        <p><strong>Hours</strong></p>
+        <ul>
+          <li>Mon–Tue: 7:30am – 1:00pm</li>
+          <li>Wed–Thu: 7:30am – 2:00pm</li>
+          <li>Fri–Sun &amp; Holidays: Closed</li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <main>
+    <section>
+      <h2 class="section-title">Online Services &amp; Quick Links</h2>
+      <div class="quick-links">
+        <div class="quick-link">
+          <h3>Pay Your Sewer Bill</h3>
+          <p>
+            Make secure online payments through the State of Maine PayPort
+            system using major credit or debit cards.
+          </p>
+          <p style="margin-top:0.35rem;">
+            <a
+              href="https://apps1.web.maine.gov/cgi-bin/ePayment/online/disclaimer?sid=2002"
+              target="_blank"
+              rel="noopener"
+            >Go to Online Payments &raquo;</a>
+          </p>
+        </div>
+
+        <div class="quick-link">
+          <h3>Financial Data</h3>
+          <p>
+            View budgets, audits, and other financial documents related to the
+            operation of the District.
+          </p>
+          <p style="margin-top:0.35rem;">
+            <a href="documents.html">View financial information &raquo;</a>
+          </p>
+        </div>
+
+        <div class="quick-link">
+          <h3>Public Notices &amp; Meetings</h3>
+          <p>
+            Stay informed about upcoming meetings, public hearings, and
+            important announcements.
+          </p>
+          <p style="margin-top:0.35rem;">
+            <a href="meetings.html">See meeting information &raquo;</a>
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="two-column">
+        <div>
+          <h2 class="section-title">About the District</h2>
+          <div class="card">
+            <h3>Who We Are</h3>
+            <p>
+              The Vassalboro Sanitary District is a five-member, trustee-run
+              quasi-municipality, originally established in 1972 to construct,
+              maintain, and operate a system of sewerage waste disposal for
+              properties within the service area.
+            </p>
+            <p>
+              Wastewater collected in Vassalboro is pumped through Winslow and
+              ultimately treated at the Kennebec Sanitary Treatment District in
+              Waterville, in accordance with state and federal environmental
+              regulations.
+            </p>
+          </div>
+        </div>
+
+        <div>
+          <h2 class="section-title">Service Area</h2>
+          <div class="card">
+            <h3>Where We Provide Service</h3>
+            <p>The District primarily serves:</p>
+            <ul>
+              <li>Village of East Vassalboro</li>
+              <li>Village of North Vassalboro</li>
+              <li>Properties connected along the main sewer collection line</li>
+            </ul>
+            <p style="margin-top:0.4rem;">
+              If you are unsure whether your property is within the District or
+              would like information about connection requirements, please
+              contact the office.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-inner">
+      <div>
+        &copy; <span id="year"></span> Vassalboro Sanitary District. All rights
+        reserved.
+      </div>
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="payments.html">Payments</a>
+        <a href="documents.html">Public Information</a>
+        <a href="contact.html">Contact</a>
+      </div>
+    </div>
+    <script>
+      document.getElementById("year").textContent = new Date().getFullYear();
+    </script>
+  </footer>
+</body>
+</html>
